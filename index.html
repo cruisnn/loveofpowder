@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Love of Powder</title>
+<meta name="description" content="Carve a name in fresh snow, climb Mt. Yotei with Blaize Kelly and see how deep it is in Hokkaido right now.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07090f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Love of Powder">
+<meta property="og:title" content="Love of Powder">
+<meta property="og:description" content="Carve a name in fresh snow, climb Mt. Yotei with Blaize Kelly and see how deep it is in Hokkaido right now.">
+<meta property="og:url" content="https://cruisnn.github.io/loveofpowder/">
+<meta property="og:image" content="https://cruisnn.github.io/loveofpowder/assets/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The words Love of Powder rising behind snowy trees and Mt. Yotei at sunrise">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preload" href="assets/fonts/summit.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/yotei.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="modulepreload" href="js/scene.js">
+<link rel="modulepreload" href="js/skier.js">
+<link rel="modulepreload" href="js/sound.js">
+<link rel="modulepreload" href="js/ui.js">
+<link rel="modulepreload" href="js/panels.js">
+<link rel="modulepreload" href="js/layout.js">
+<link rel="modulepreload" href="js/glyphs.js">
+<link rel="modulepreload" href="js/weather.js">
+<link rel="modulepreload" href="js/light.js">
+<link rel="modulepreload" href="js/letters.js">
+<link rel="modulepreload" href="js/snow.js">
+<link rel="modulepreload" href="js/shapes.js">
+<link rel="modulepreload" href="js/content.js">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<main id="app">
+  <h1>Love of Powder</h1>
+  <canvas id="scene" tabindex="0" role="application" aria-label="Snowy trees below Mt. Yotei. Use the arrow keys to ski and the space bar for a trick."></canvas>
+  <canvas id="skier" aria-hidden="true"></canvas>
+</main>
+<div id="splash" aria-hidden="true">
+  <svg viewBox="0 0 512 512">
+    <mask id="draw" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <path fill="#fff" d="M0 0H512V243L443 257Q330 262 233 286H0Z"/>
+      <path class="track" pathLength="1" fill="none" stroke="#fff" stroke-width="90" d="M440 262C330 285 190 315 186 364C184 400 300 412 400 418"/>
+    </mask>
+    <path mask="url(#draw)" fill="#07090f" fill-rule="evenodd" d="M200 62L37 285H233C300 276 352 264 400 264C427 265 436 274 423 282C400 292 365 301 329 314C286 331 269 348 269 364C271 392 322 410 391 418L388 414C345 400 302 383 302 362C304 336 362 318 447 293C470 284 463 263 443 259L411 244 316 127 281 166ZM197 100L244 177 223 171 202 200 178 171 123 198ZM315 155L347 206 322 198 312 209 292 182ZM411 274C340 284 265 302 221 321C190 336 178 352 178 370C180 402 236 421 282 421C240 405 215 388 215 368C216 335 290 308 408 279L413 276Z"/>
+  </svg>
+</div>
+<noscript>
+  <style>#splash{display:none}</style>
+  <div style="position:fixed;inset:0;overflow:auto;padding:24px;background:#fff;color:#07090f">
+    <p><b>Love of Powder.</b> Born from a love of skiing. Connected by a love of powder.</p>
+    <p>This page needs JavaScript to draw the mountain. You can also find Love of Powder on <a href="https://www.instagram.com/loveofpowder/">Instagram</a> and <a href="https://www.facebook.com/loveofpowder">Facebook</a>, and watch Blaize Kelly's films on <a href="https://www.youtube.com/@BlaizeKelly">YouTube</a>.</p>
+  </div>
+</noscript>
+</body>
+</html>
